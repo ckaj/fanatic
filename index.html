@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="cs" data-theme="luxury" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportovní bar FANATIC | Pivo a sport</title>
+    <meta name="description" content="Sportovní bar FANATIC – dobře načepované pivo, oblíbené nápoje a sportovní přenosy.">
+    <link href="./dist/output.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar sticky top-0 z-50 flex-wrap bg-base-100/95 px-2 shadow-sm backdrop-blur sm:px-4 md:px-8">
+        <div class="navbar-start w-auto flex-none items-center">
+            <a class="btn btn-ghost !h-10 !min-h-10 px-2 !text-2xl font-bold font-display sm:!text-3xl" href="#">FANATIC</a>
+            <div id="bar-status" class="badge badge-neutral ml-1 !h-8 whitespace-nowrap rounded-full border border-error/30 bg-error/10 !px-3 text-[10px] font-extrabold uppercase tracking-wide text-error shadow-lg backdrop-blur sm:!h-7 sm:!px-2.5 sm:text-[9px]" role="status" aria-live="polite">
+                <span id="bar-status-text">NAČÍTÁ SE</span>
+            </div>
+        </div>
+        <nav class="mt-1 flex w-full justify-center sm:ml-auto sm:mt-0 sm:w-auto" aria-label="Hlavní navigace">
+            <ul class="menu menu-horizontal flex-wrap justify-center gap-0 px-0 text-[10px] font-bold sm:flex-nowrap sm:gap-1 sm:text-xs md:gap-2 md:text-sm">
+                <li><a href="#menu">NABÍDKA</a></li>
+                <li><a class="px-2 sm:px-3" href="#poloha">KDE NÁS NAJDETE?</a></li>
+                <li><a href="#galerie">GALERIE</a></li>
+                <li><a href="#kontakt">KONTAKT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero min-h-[70vh] bg-cover bg-center" style="background-image: url('img/bg.png');">
+            <div class="hero-overlay bg-black/60"></div>
+            <div class="hero-content w-full max-w-7xl justify-start px-4 text-left text-neutral-content md:px-8">
+                <div>
+                    <h1 class="mb-5 text-5xl font-bold md:text-7xl font-display text-accent">STUDENÉ PIVO A SPORT</h1>
+                    <p class="mb-8 max-w-2xl text-left text-lg md:text-xl font-sans">
+                        Zastavte se na dobře načepované pivo a sledujte sport v příjemné atmosféře.
+                    </p>
+                    <a class="btn bg-background btn-primary btn-lg h-12 min-h-12 w-48 font-sans font-bold" href="#menu">NABÍDKA</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="bg-base-100 px-4 py-20 md:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="mb-12 text-center">
+                    <p class="mb-3 font-bold uppercase tracking-[0.2em] text-primary">Co u nás najdete</p>
+                    <h2 class="font-display text-4xl font-bold md:text-5xl">NAŠE MENU</h2>
+                    <p class="mx-auto mt-4 max-w-2xl text-base-content/70">Pivo a další oblíbené nápoje.</p>
+                </div>
+                <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="card overflow-hidden border border-base-300 bg-base-200 shadow-sm">
+                        <img src="img/pivo.jpg" alt="Čerstvě načepované pivo" class="aspect-[16/9] w-full object-cover" loading="lazy">
+                        <div class="card-body gap-1 p-4"><div class="flex items-start justify-between gap-2"><h3 class="card-title font-display text-xl">ČEPOVANÉ PIVO</h3><span class="shrink-0 font-bold text-primary">od 45 Kč</span></div><p class="text-sm text-base-content/70">Světlé pivo podáváme vychlazené a čerstvě načepované.</p></div>
+                    </article>
+                    <article class="card overflow-hidden border border-base-300 bg-base-200 shadow-sm">
+                        <img src="img/nealko.jpg" alt="Výběr nealkoholických nápojů" class="aspect-[16/9] w-full object-cover" loading="lazy">
+                        <div class="card-body gap-1 p-4"><div class="flex items-start justify-between gap-2"><h3 class="card-title font-display text-xl">NEALKO NÁPOJE</h3><span class="shrink-0 font-bold text-primary">od 35 Kč</span></div><p class="text-sm text-base-content/70">Voda, limonády, kola a další nealkoholické nápoje.</p></div>
+                    </article>
+                    <article class="card overflow-hidden border border-base-300 bg-base-200 shadow-sm">
+                        <img src="img/drinky.jpg" alt="Míchané drinky" class="aspect-[16/9] w-full object-cover" loading="lazy">
+                        <div class="card-body gap-1 p-4"><div class="flex items-start justify-between gap-2"><h3 class="card-title font-display text-xl">DRINKY</h3><span class="shrink-0 font-bold text-primary">od 90 Kč</span></div><p class="text-sm text-base-content/70">Vyberte si z oblíbených míchaných nápojů.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="poloha" class="bg-neutral px-4 py-20 text-neutral-content md:px-8">
+            <div class="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2">
+                <div>
+                    <p class="mb-3 font-bold uppercase tracking-[0.2em] text-primary">Zastavte se</p>
+                    <h2 class="font-display text-4xl font-bold md:text-5xl">KDE NÁS NAJDETE?</h2>
+                    <p class="mt-5 max-w-xl text-lg text-neutral-content/75">Zastavte se ve FANATICU na pivo a sportovní přenos. Budeme se těšit!</p>
+                </div>
+                <div class="rounded-box border border-neutral-content/15 bg-base-100 p-6 text-base-content shadow-xl sm:p-8">
+                    <div class="grid gap-6 sm:grid-cols-[1fr_auto] sm:items-start">
+                        <div>
+                            <span class="text-3xl" aria-hidden="true">📍</span>
+                            <h3 class="mt-4 font-display text-2xl font-bold">SPORTOVNÍ BAR FANATIC</h3>
+                            <p class="mt-2 text-base-content/70">Trebišovská 642, 284 01 Kutná Hora 1-Hlouška</p>
+                        </div>
+                        <div id="opening-hours" class="text-base-content/70 sm:border-l sm:border-base-300 sm:pl-6">
+                            <p class="mb-2 font-bold text-base-content">Otevírací doba</p>
+                            <div class="grid grid-cols-1 gap-y-1 text-sm">
+                                <p>Pondělí – Středa: 10:00–0:00</p>
+                                <p>Čtvrtek – Pátek: 10:00–1:00</p>
+                                <p>Sobota – Neděle: 10:00–0:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-box border border-neutral-content/15 shadow-xl md:col-span-2">
+                    <iframe
+                        title="Mapa – Sportovní bar FANATIC"
+                        src="https://www.google.com/maps?q=FANATIC%20sportovn%C3%AD%20bar%20%C4%8Cesko&output=embed"
+                        class="h-80 w-full"
+                        style="border:0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="galerie" class="bg-base-100 px-4 py-20 md:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="mb-10 text-center">
+                    <p class="mb-3 font-bold uppercase tracking-[0.2em] text-primary">Mrkněte k nám</p>
+                    <h2 class="font-display text-4xl font-bold md:text-5xl">GALERIE</h2>
+                </div>
+                <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    <figure class="group relative overflow-hidden rounded-box border border-base-300 bg-base-200 shadow-md">
+                        <img src="img/galerie1.jpg" alt="Interiér sportovního baru FANATIC" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                    </figure>
+                    <figure class="group relative overflow-hidden rounded-box border border-base-300 bg-base-200 shadow-md">
+                        <img src="img/galerie2.jpg" alt="Posezení v baru FANATIC" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                    </figure>
+                    <figure class="group relative overflow-hidden rounded-box border border-base-300 bg-base-200 shadow-md sm:col-span-2 lg:col-span-1">
+                        <img src="img/galerie3.jpg" alt="Sportovní atmosféra v baru FANATIC" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontakt" class="border-t border-base-300 bg-base-200 px-4 py-16 text-center md:px-8">
+            <div class="mx-auto max-w-3xl">
+                <p class="mb-3 font-bold uppercase tracking-[0.2em] text-primary">Kontakt</p>
+                <h2 class="font-display text-4xl font-bold">NAPIŠTE NEBO ZAVOLEJTE</h2>
+                <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+                    <a href="tel:+420123456789" class="btn btn-primary min-w-52">+420 123 456 789</a>
+                    <a href="mailto:info@sportbar-fanatic.cz" class="btn btn-outline border-primary text-primary min-w-52">info@sportbar-fanatic.cz</a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="bg-base-300 px-4 py-6 text-center text-sm text-base-content/70">
+        <p>Sport Bar Fanatic © Vytvořil David Zíka 2026</p>
+    </footer>
+    <script>
+        (() => {
+            const status = document.getElementById('bar-status');
+            const statusText = document.getElementById('bar-status-text');
+            // Pořadí dnů odpovídá hodnotě Date.getDay(): neděle až sobota.
+            const hours = [
+                { open: 10, close: 24 }, // neděle
+                { open: 10, close: 24 }, // pondělí
+                { open: 10, close: 24 }, // úterý
+                { open: 10, close: 24 }, // středa
+                { open: 10, close: 25 }, // čtvrtek
+                { open: 10, close: 25 }, // pátek
+                { open: 10, close: 24 }  // sobota
+            ];
+            const dayNames = ['neděle', 'pondělí', 'úterý', 'středa', 'čtvrtek', 'pátek', 'sobota'];
+
+            function updateStatus() {
+                const now = new Date();
+                const day = now.getDay();
+                const today = hours[day];
+                const yesterday = hours[(day + 6) % 7];
+                const time = now.getHours() + now.getMinutes() / 60;
+                const stillOpenFromYesterday = yesterday.close > 24 && time < yesterday.close - 24;
+                const isOpen = stillOpenFromYesterday || (time >= today.open && time < today.close);
+
+                status.classList.toggle('border-success/30', isOpen);
+                status.classList.toggle('bg-success/10', isOpen);
+                status.classList.toggle('text-success', isOpen);
+                status.classList.toggle('border-error/30', !isOpen);
+                status.classList.toggle('bg-error/10', !isOpen);
+                status.classList.toggle('text-error', !isOpen);
+                if (isOpen) {
+                    const closingHour = stillOpenFromYesterday ? yesterday.close - 24 : today.close % 24;
+                    statusText.textContent = `OTEVŘENO · do ${closingHour}:00`;
+                } else {
+                    const daysUntilOpening = time < today.open ? 0 : 1;
+                    const openingDay = (day + daysUntilOpening) % 7;
+                    statusText.textContent = `ZAVŘENO · otevírá ${dayNames[openingDay]} 10:00`;
+                }
+            }
+
+            updateStatus();
+            window.setInterval(updateStatus, 60 * 1000);
+        })();
+    </script>
+</body>
+</html>

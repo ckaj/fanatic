@@ -4,8 +4,9 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        display: ['Oswald', 'sans-serif'],
+        display: ['DM Sans', 'sans-serif'],
         sans: ['Nunito Sans', 'sans-serif'],
+        logo: ['Special Elite', 'cursive'],
       },
       colors: {
         accent: '#FFE100',
